@@ -1,0 +1,194 @@
+🧪 SDP Open Book Examination
+Project Option: Developer Portfolio Builder (Frontend Only SPA)
+
+Duration: 5 Hours (Development)
+Evaluation: 2:00 – 4:00 PM (Demo + GitHub Review)
+Difficulty Level: Medium → Moderate Advanced (MCA Level)
+Backend: ❌ Not Allowed (Frontend State Only)
+
+📌 Problem Statement
+
+Design and implement a Developer Portfolio Builder Application using React.
+
+The application must allow a developer to:
+
+Dynamically manage portfolio sections
+
+Edit content via forms
+
+Preview portfolio live
+
+Switch themes globally
+
+Maintain clean component composition
+
+Implement accessibility standards
+
+Write snapshot tests
+
+(Advanced) Configure Storybook for reusable components
+
+This project evaluates:
+
+Component composition
+
+Dynamic rendering
+
+Form handling
+
+Context usage
+
+Reusability design
+
+Testing fundamentals
+
+Accessibility compliance
+
+🎯 SECTION A — CORE REQUIREMENTS (70 Marks)
+1️⃣ Portfolio Layout & Routing (10 Marks)
+Routes Required
+/edit
+/preview
+
+
+/edit → Portfolio editor interface
+
+/preview → Final portfolio view
+
+Use React Router v6.
+
+2️⃣ Dynamic Profile Sections (20 Marks)
+
+The portfolio must support dynamic sections such as:
+
+About
+
+Skills
+
+Projects
+
+Experience
+
+Contact
+
+Functional Requirements
+
+Sections should render dynamically based on configuration state.
+
+User must be able to:
+
+Add a section
+
+Remove a section
+
+Reorder sections (optional simple reorder)
+
+Technical Requirements
+
+Use component composition.
+
+Use reusable SectionWrapper component.
+
+Store section configuration in global state (Context).
+
+3️⃣ Editable Sections via Forms (20 Marks)
+Functional Requirements
+
+Each section must be editable via a form:
+
+Example:
+
+About Section
+
+Name
+
+Title
+
+Bio
+
+Projects Section
+
+Project name
+
+Description
+
+GitHub link
+
+Technical Requirements
+
+Use React Hook Form.
+
+Basic validation (required fields).
+
+Live preview updates immediately.
+
+State must be stored centrally (Context).
+
+Explain in comments:
+
+Why lifting state to Context helps live preview.
+
+4️⃣ Theme Switching (Context-Based) (10 Marks)
+Functional Requirements
+
+Provide at least 2 themes:
+
+Light
+
+Dark
+
+Theme switcher toggle in header.
+
+Theme must apply globally.
+
+Technical Requirements
+
+Create ThemeContext.
+
+Persist theme selection (optional bonus).
+
+Use Tailwind dark mode or CSS variables.
+
+Explain:
+
+Why Context is ideal for theme state.
+
+5️⃣ Clean Component Composition (10 Marks)
+
+You must design:
+
+Reusable components such as:
+
+SectionWrapper
+
+Card
+
+Button
+
+FormInput
+
+ProjectItem
+
+Avoid duplicate UI logic.
+
+6️⃣ Storybook Setup for Reusable Components (10 Marks)
+
+You must:
+
+Configure Storybook.
+
+Add stories for at least 3 components:
+
+Button
+
+SectionWrapper
+
+ProjectItem
+
+Demonstrate:
+
+Component-driven development.
+
+Explain:
+
+Why Storybook improves scalability.
